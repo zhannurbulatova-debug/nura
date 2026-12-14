@@ -1,0 +1,289 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Bitter', Georgia, serif;
+    --font-sans: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: #f6efe2;
+    color: #3a2b1c;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes gentleBob {
+  0%, 100% {
+    transform: translateY(0px) scaleY(1);
+  }
+  50% {
+    transform: translateY(-2.5px) scaleY(1.015);
+  }
+}
+
+@keyframes walkBob {
+  0%, 100% {
+    transform: translateY(0px) scale(1, 1);
+  }
+  25% {
+    transform: translateY(-5px) scale(0.98, 1.03);
+  }
+  50% {
+    transform: translateY(0px) scale(1.02, 0.97);
+  }
+  75% {
+    transform: translateY(-5px) scale(0.98, 1.03);
+  }
+}
+
+@keyframes walkLegLeft {
+  0%, 100% {
+    transform: rotate(-18deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(18deg) translateY(-2px);
+  }
+}
+
+@keyframes walkLegRight {
+  0%, 100% {
+    transform: rotate(18deg) translateY(-2px);
+  }
+  50% {
+    transform: rotate(-18deg) translateY(0px);
+  }
+}
+
+@keyframes walkArmLeft {
+  0%, 100% {
+    transform: rotate(16deg);
+  }
+  50% {
+    transform: rotate(-16deg);
+  }
+}
+
+@keyframes walkArmRight {
+  0%, 100% {
+    transform: rotate(-16deg);
+  }
+  50% {
+    transform: rotate(16deg);
+  }
+}
+
+@keyframes cropSway {
+  0%, 100% {
+    transform: rotate(-2deg) scaleY(1);
+  }
+  50% {
+    transform: rotate(2deg) scaleY(1.02);
+  }
+}
+
+@keyframes readyPulse {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    filter: drop-shadow(0 2px 4px rgba(245, 158, 11, 0.25));
+  }
+  50% {
+    transform: translateY(-4px) scale(1.07);
+    filter: drop-shadow(0 6px 10px rgba(245, 158, 11, 0.45));
+  }
+}
+
+@keyframes floatReward {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.9);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-38px) scale(1.05);
+  }
+}
+
+@keyframes animalStroll {
+  0%, 100% {
+    transform: translateX(0px) translateY(0px);
+  }
+  25% {
+    transform: translateX(6px) translateY(-2.5px);
+  }
+  50% {
+    transform: translateX(10px) translateY(0px);
+  }
+  75% {
+    transform: translateX(4px) translateY(1.5px);
+  }
+}
+
+@keyframes fireflyFloat {
+  0%, 100% {
+    opacity: 0.2;
+    transform: translate(0px, 0px) scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(10px, -12px) scale(1.25);
+  }
+}
+
+@keyframes smokeRise {
+  0% {
+    opacity: 0.75;
+    transform: translateY(0px) scale(0.8);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-14px) translateX(4px) scale(1.45);
+  }
+}
+
+@keyframes petalDrift {
+  0% {
+    opacity: 0;
+    transform: translate(0px, -8px) rotate(0deg);
+  }
+  20% {
+    opacity: 0.75;
+  }
+  80% {
+    opacity: 0.75;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(26px, 46px) rotate(140deg);
+  }
+}
+
+@keyframes butterflyFlutter {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  25% {
+    transform: translate(14px, -10px) scale(1.05);
+  }
+  50% {
+    transform: translate(28px, 3px) scale(0.95);
+  }
+  75% {
+    transform: translate(12px, 10px) scale(1.02);
+  }
+}
+
+.animate-gentle-bob {
+  transform-origin: bottom center;
+  animation: gentleBob 2.8s ease-in-out infinite;
+}
+
+.animate-walk-bob {
+  transform-origin: bottom center;
+  animation: walkBob 0.34s ease-in-out infinite;
+}
+
+.animate-walk-leg-left {
+  transform-origin: 19px 39px;
+  animation: walkLegLeft 0.34s ease-in-out infinite;
+}
+
+.animate-walk-leg-right {
+  transform-origin: 29px 39px;
+  animation: walkLegRight 0.34s ease-in-out infinite;
+}
+
+.animate-walk-arm-left {
+  transform-origin: 13px 27px;
+  animation: walkArmLeft 0.34s ease-in-out infinite;
+}
+
+.animate-walk-arm-right {
+  transform-origin: 35px 27px;
+  animation: walkArmRight 0.34s ease-in-out infinite;
+}
+
+.animate-crop-sway {
+  transform-origin: bottom center;
+  animation: cropSway 3.4s ease-in-out infinite;
+}
+
+.animate-ready-pulse {
+  animation: readyPulse 1.8s ease-in-out infinite;
+}
+
+.animate-float-reward {
+  animation: floatReward 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-animal-stroll {
+  animation: animalStroll 6s ease-in-out infinite;
+}
+
+.animate-firefly {
+  animation: fireflyFloat 4.2s ease-in-out infinite;
+}
+
+.animate-smoke-rise {
+  animation: smokeRise 2.2s ease-out infinite;
+}
+
+.animate-petal-drift {
+  animation: petalDrift 6.5s linear infinite;
+}
+
+.animate-butterfly {
+  animation: butterflyFlutter 7.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gentle-bob,
+  .animate-walk-bob,
+  .animate-walk-leg-left,
+  .animate-walk-leg-right,
+  .animate-walk-arm-left,
+  .animate-walk-arm-right,
+  .animate-crop-sway,
+  .animate-ready-pulse,
+  .animate-animal-stroll,
+  .animate-firefly,
+  .animate-smoke-rise,
+  .animate-petal-drift,
+  .animate-butterfly {
+    animation: none !important;
+  }
+}
+
+.cozy-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.cozy-scroll::-webkit-scrollbar-track {
+  background: rgba(120, 90, 50, 0.08);
+  border-radius: 999px;
+}
+
+.cozy-scroll::-webkit-scrollbar-thumb {
+  background: rgba(120, 90, 50, 0.25);
+  border-radius: 999px;
+}

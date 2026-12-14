@@ -1,0 +1,6 @@
+{
+  "name": "Солнечная Усадьба",
+  "description": "Уютная 2D-игра про ферму: выращивайте урожай, ухаживайте за животными, готовьте угощения и развивайте хозяйство в своём темпе.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
